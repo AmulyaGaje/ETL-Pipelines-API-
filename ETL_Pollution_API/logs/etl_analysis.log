@@ -1,0 +1,12 @@
+2025-12-11 13:39:54,767 - INFO - Fetching table air_quality_data from Supabase
+2025-12-11 13:39:55,240 - INFO - HTTP Request: GET https://objkmusbtwmuiqdpofap.supabase.co/rest/v1/air_quality_data?select=%2A "HTTP/1.1 200 OK"
+2025-12-11 13:39:55,252 - INFO - Fetched 545 rows from air_quality_data
+2025-12-11 13:39:55,278 - INFO - Saved summary metrics to C:\Users\AMULYA GAJE\OneDrive\Desktop\ETL_Delivery_API\data\processed\summary_metrics.csv
+2025-12-11 13:39:55,290 - INFO - Saved city risk distribution to C:\Users\AMULYA GAJE\OneDrive\Desktop\ETL_Delivery_API\data\processed\city_risk_distribution.csv
+2025-12-11 13:39:55,305 - INFO - Saved pollution trends to C:\Users\AMULYA GAJE\OneDrive\Desktop\ETL_Delivery_API\data\processed\pollution_trends.csv
+2025-12-11 13:39:56,019 - INFO - Saved PM2.5 histogram to C:\Users\AMULYA GAJE\OneDrive\Desktop\ETL_Delivery_API\data\processed\plots\histogram_pm25.png
+2025-12-11 13:39:56,529 - INFO - Saved risk flags per city bar chart to C:\Users\AMULYA GAJE\OneDrive\Desktop\ETL_Delivery_API\data\processed\plots\risk_flags_per_city.png
+2025-12-11 13:39:56,903 - INFO - Saved hourly PM2.5 trends to C:\Users\AMULYA GAJE\OneDrive\Desktop\ETL_Delivery_API\data\processed\plots\hourly_pm25_trends.png
+2025-12-11 13:39:57,287 - INFO - Saved scatter severity vs pm2_5 to C:\Users\AMULYA GAJE\OneDrive\Desktop\ETL_Delivery_API\data\processed\plots\severity_vs_pm25.png
+2025-12-11 13:39:57,288 - INFO - ETL analysis completed successfully.
+2025-12-11 13:39:57,288 - INFO - Total run time: 2.52 seconds
